@@ -1,0 +1,1 @@
+* [HAR (file format)](https://en.wikipedia.org/wiki/HAR_(file_format)) - use to generate test plans/cases
