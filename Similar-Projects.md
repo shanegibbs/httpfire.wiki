@@ -4,6 +4,7 @@
 * [wrk](https://github.com/wg/wrk) - written in `C`
 * [autocannon](https://github.com/mcollina/autocannon) - `nodejs`
 * [bombardier](https://github.com/codesenberg/bombardier) - `go`, using `fasthttp`
+* [slowhttptest](https://github.com/shekyan/slowhttptest) - `DoS` attack simulator
 
 ### Articles
 
